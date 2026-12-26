@@ -71,3 +71,22 @@ Notes
 - Proxuma needs a Microsoft sign-in before it can read data. The script prints the command. Read its data protection limits first.
 - Turn on another borghei set with `claude plugin enable legal-skills@claude-code-skills`.
 - borghei Claude-Skills is under MIT with the Commons Clause, which restricts selling it, including paid services based mainly on it.
+
+## Game art tools
+
+A fourth script installs these. It only needs git.
+
+```sh
+bash install-game-skills.sh
+```
+
+| Repository | What it is for |
+|---|---|
+| [Game Assets Enhancer](https://github.com/adamlyttleapps/claude-skill-game-assets-enhancer) | A skill that improves a game's art, depth and polish. Making new images needs a paid fal.ai key |
+| [LYGIA](https://github.com/patriciogonzalezvivo/lygia) | A library of shader functions for lighting, colour and effects |
+| [GTAV-Claude-MCP](https://github.com/TabbedScamper/GTAV-CLAUDE-MCP) | Downloaded only: needs GTA V story mode on a Windows PC. It changes the running game's memory, so antivirus may flag it, and it must never be used in GTA Online |
+| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | Already installed by `install-tools.sh` |
+
+Notes
+
+- LYGIA is free for noncommercial use. Commercial use needs its [paid or sponsor licence](https://lygia.xyz/license), except for the functions marked MIT in their own file.
