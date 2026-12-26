@@ -7,7 +7,7 @@ set -euo pipefail
 
 TOOLS_DIR=${TOOLS_DIR:-$HOME/claude-tools}
 REPOS=$TOOLS_DIR/powerbi-repos
-BORGHEI_ON=${BORGHEI_ON:-data-analytics-skills finance-skills business-operations-skills documents-skills}
+BORGHEI_ON=${BORGHEI_ON:-pm-skills data-analytics-skills finance-skills business-operations-skills documents-skills}
 mkdir -p "$REPOS" "$HOME/.claude/agents" "$HOME/.claude/commands"
 say() { printf '\n== %s\n' "$*"; }
 
