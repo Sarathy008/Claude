@@ -50,3 +50,24 @@ It needs git, Node 22+, npm, Python 3, curl and uv. Run it again to update.
 | [MotionClone](https://github.com/LPengYang/MotionClone) | Downloaded only: needs an NVIDIA GPU and separate model files |
 | [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | A reference list, nothing to install |
 | [powerbi-claude-skills](https://github.com/lukasreese/powerbi-claude-skills) | Gather Power BI report requirements, and build report pages in PBIP projects |
+
+## Power BI plugins and the borghei skills library
+
+A third script installs these. It needs Claude Code, git, uv, curl and Python 3.
+
+```sh
+bash install-powerbi-skills.sh
+```
+
+| Source | What it is for |
+|---|---|
+| [power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development) | 14 plugins for reports, semantic models, DAX, PBIP projects and Fabric |
+| [Proxuma powerbi-claude-skills](https://github.com/Proxuma/powerbi-claude-skills) | Ask questions of your Power BI data and get HTML reports. Commands: `/powerbi`, `/powerbireport`, `/powerbidashboard`, `/powerbireportQBR`, `/projectreport` |
+| [power-bi-visualization-expert](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/agents/expert-advisors/power-bi-visualization-expert.md) | An agent that advises on report design |
+| [borghei Claude-Skills](https://github.com/borghei/Claude-Skills) | 400+ business skills in 21 sets. Data analytics, finance, business operations and documents are on; the rest are installed but off |
+
+Notes
+
+- Proxuma needs a Microsoft sign-in before it can read data. The script prints the command. Read its data protection limits first.
+- Turn on another borghei set with `claude plugin enable pm-skills@claude-code-skills`.
+- borghei Claude-Skills is under MIT with the Commons Clause, which restricts selling it, including paid services based mainly on it.
